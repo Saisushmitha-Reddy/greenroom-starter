@@ -119,11 +119,17 @@ export default async function ShowDetailPage({
               </span>
             </div>
           </div>
-          <Link href={`/shows/${show.id}/settle`} className="mt-6 shrink-0">
+          <Link href={`/shows/${show.id}/settle`} className="mt-6 shrink-0">    
             <Button variant="brand" size="lg">
               <FileSpreadsheet className="h-4 w-4" />
               {settlement ? "View settlement" : "Settle show"}
             </Button>
+
+            <Link href={`/shows/${show.id}/flags`}>
+              <Button variant="outline" size="sm">
+                Pre-show flags
+              </Button>
+            </Link> 
           </Link>
         </div>
 
